@@ -19,3 +19,4 @@ _© 2024 XYZ, Inc.
 =======
 # coding-project-template
 >>>>>>> parent of d8324ad (Update README.md)
+>>>>>>> updated project documentation
